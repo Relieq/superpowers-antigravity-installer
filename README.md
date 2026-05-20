@@ -1,6 +1,10 @@
 # Superpowers for Antigravity Installer
 
-Bộ cài đặt nhanh thư viện kỹ năng (skills) **Superpowers** cho môi trường Google Antigravity.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+> **Description:** One-click installer and configuration wrapper to equip Google Antigravity with Superpowers agentic skills (TDD, Systematic Debugging, Planning, Brainstorming).
+>
+> *Bộ cài đặt tự động và tích hợp thư viện kỹ năng Superpowers vào môi trường Google Antigravity IDE chỉ với 1 click.*
 
 ## Giới thiệu
 **Superpowers** mang đến quy trình làm việc chuẩn mực cho các AI Coding Agent:
